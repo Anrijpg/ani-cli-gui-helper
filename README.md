@@ -1,4 +1,3 @@
-# ani-cli helper
 front end gui for ani-cli.
 
 # dependencies
