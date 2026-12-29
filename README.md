@@ -1,3 +1,5 @@
+# [download](https://github.com/Anrijpg/ani-cli-gui-helper/releases/tag/download)
+
 front end gui for ani-cli.
 
 just download the .py file and run it.                                                                                                                                                                                                                       
