@@ -1,5 +1,8 @@
 front end gui for ani-cli.
 
+just download the .py file and run it.
+if you can't run as an executable try (chmod +x [file location])
+
 # dependencies
 
 [computer](https://share.google/WjKntN6i3xtUOlNi7)
